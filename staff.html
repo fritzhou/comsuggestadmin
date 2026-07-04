@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint & Suggestion System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>TVL Complaint & Suggestion System</h1>
+    <p>Submit your complaint or suggestion below</p>
+
+    <form id="submissionForm">
+      
+      <label>Type of Submission</label>
+      <select id="type" required>
+        <option value="">-- Select --</option>
+        <option value="Complaint">Complaint</option>
+        <option value="Suggestion">Suggestion</option>
+      </select>
+
+      <label>Message</label>
+      <textarea id="message" required placeholder="Write your concern or suggestion..."></textarea>
+
+      <label>Name (Optional)</label>
+      <input type="text" id="name">
+
+      <label>Email (Optional)</label>
+      <input type="email" id="email">
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p id="successMsg" class="success"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
